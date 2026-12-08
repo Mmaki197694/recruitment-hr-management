@@ -1,27 +1,51 @@
-# Recruitment & HR Management Portfolio
+# HR & Recruitment Operations Portfolio
 
-## Project Overview
-This project demonstrates practical skills in recruitment coordination, HR administration and candidate management.
+**Professional Development | Recruitment | HR Administration | Operations**
 
-## Project Objectives
-- Organise and maintain candidate information.
-- Track recruitment applications.
-- Screen CVs against job requirements.
-- Coordinate interviews and follow-ups.
-- Monitor recruitment progress.
+## About This Portfolio
 
-## Key Skills Demonstrated
+Welcome to my HR and Recruitment Operations portfolio.
+
+This portfolio showcases practical demonstration projects developed to demonstrate my knowledge and developing skills in recruitment administration, candidate management, HR coordination and recruitment reporting.
+
+My professional background includes Human Resources, Learning & Development coordination, administration and customer service. I also hold a recruitment qualification.
+
+## Projects
+
+### 1. Candidate Tracking System
+A sample candidate database designed to organise applications and monitor recruitment progress.
+
+### 2. CV Screening Matrix
+A structured assessment tool demonstrating how candidates can be evaluated against job-related criteria.
+
+### 3. Interview Scheduling Tracker
+A sample tool for coordinating interviews and monitoring interview statuses.
+
+### 4. Recruitment Performance Report
+A sample management report demonstrating recruitment data analysis and recommendations.
+
+## Skills Demonstrated
+
 - Recruitment Administration
-- Candidate Management
-- CV Screening
+- Candidate Screening
 - Interview Coordination
-- Data Management
 - HR Administration
+- Recruitment Reporting
+- Data Management
+- Candidate Communication
 - Microsoft Office
-- Communication and Organisation
+- Organisation and Attention to Detail
 
-## About This Project
-This is a practical learning project developed to demonstrate my understanding of recruitment processes and HR administrative responsibilities.
+## Tools Used
 
-**Project Status:** Initial development# recruitment-hr-management
-Description: My first recruitment and HR administration portfolio project.
+- GitHub
+- Markdown
+- CSV files
+
+## Project Disclaimer
+
+These are self-developed demonstration projects using fictional sample candidate information. They were created for professional development and to demonstrate practical understanding of recruitment processes.
+
+## Career Interests
+
+Interested in opportunities within Recruitment Operations, HR Administration, Talent Acquisition Support and Remote Administrative Operations.
